@@ -12,11 +12,9 @@ Welcome to my GitHub profile. I am a highly curious developer who loves studying
 
 * Diving deep into ML algorithms and AI models.
 * Working on projects that bridge the gap between theoretical computer science and practical AI applications.
-* *(Feel free to add a specific project you are working on right now!)*
 
 ## 🛠️ Languages and Tools
 
-*(Here you can list the technologies you use. For example:)*
 * **Languages:** Python, C++, Java
 * **AI/ML:** PyTorch, TensorFlow, Scikit-Learn, Pandas
 * **Tools:** Git, Docker, Jupyter
