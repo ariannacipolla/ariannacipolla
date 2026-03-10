@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Arianna! 👋
 
-<!--
-**ariannacipolla/ariannacipolla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile. I am a highly curious developer who loves studying new concepts and constantly learning. 
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🎓 I am currently a Master's student in **Computer Science** at the [University of Parma](https://en.unipr.it/).
+* 🧠 I have a deep passion for continuous learning and exploring complex topics.
+* 🤖 Right now, my main focus and current work revolve around **Machine Learning** and **Artificial Intelligence**.
+
+## 🚀 What I'm Up To
+
+* Diving deep into ML algorithms and AI models.
+* Working on projects that bridge the gap between theoretical computer science and practical AI applications.
+* *(Feel free to add a specific project you are working on right now!)*
+
+## 🛠️ Languages and Tools
+
+*(Here you can list the technologies you use. For example:)*
+* **Languages:** Python, C++, Java
+* **AI/ML:** PyTorch, TensorFlow, Scikit-Learn, Pandas
+* **Tools:** Git, Docker, Jupyter
